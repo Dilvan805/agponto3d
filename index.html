@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a08">
+  <title>AGponto3D — Impressão 3D em Itambé/BA | Chaveiros, Letreiros e Peças sob Encomenda</title>
+  <meta name="description" content="AGponto3D: impressão 3D personalizada em Itambé, Bahia. Chaveiros com nome, chaveiros articulados, letreiros, plaquinhas Pix, suportes, organizadores e peças sob encomenda no varejo e atacado.">
+  <meta property="og:title" content="AGponto3D — Impressão 3D em Itambé/BA">
+  <meta property="og:description" content="Chaveiros personalizados, letreiros, plaquinhas Pix e peças sob encomenda com prévia antes de imprimir. Atacado para lojas a partir de 10 unidades.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://dilvan805.github.io/agponto3d/">
+  <meta property="og:image" content="https://dilvan805.github.io/agponto3d/imagens/banner-principal.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="imagens/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="AGponto3D — Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M32 10L50 20.5V41.5L32 52L14 41.5V20.5L32 10Z" stroke="#22c55e" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M32 10V31M32 31L50 20.5M32 31L14 20.5" stroke="#22c55e" stroke-width="3" stroke-linejoin="round" opacity="0.72"/>
+            <path d="M32 31V52" stroke="#f4c430" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="32" cy="31" r="6" fill="#f4c430"/>
+          </svg>
+        </span>
+        <span class="brand-text">AG<span class="dot">ponto</span><span class="d3">3D</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#atacado">Atacado</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" id="header-wa-btn" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa aria-label="Pedir orçamento no WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/>
+          </svg>
+          <span class="header-cta-label">WhatsApp</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile" aria-hidden="true">
+    <a class="mobile-link" href="#catalogo">Catálogo</a>
+    <a class="mobile-link" href="#atacado">Tabela de Atacado</a>
+    <a class="mobile-link" href="#como-funciona">Como funciona</a>
+    <a class="mobile-link" href="#duvidas">Perguntas frequentes</a>
+    <a class="btn btn-primary btn-block" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+      Pedir orçamento no WhatsApp
+    </a>
+  </nav>
+
+  <main>
+    <!-- Banner principal com parallax -->
+    <section class="hero" id="inicio">
+      <div class="hero-media" id="hero-media" aria-hidden="true">
+        <!-- TROCAR FOTO DO BANNER: substitua o arquivo imagens/banner-principal.jpg -->
+        <img class="hero-bg-img" src="imagens/banner-principal.jpg" alt="" width="1344" height="756" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Itambé · Bahia · Impressão 3D</p>
+        <h1 class="hero-title">
+          Chaveiros personalizados, <span class="accent-yellow">letreiros</span> e peças sob encomenda<span class="accent-green">.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Transformamos sua ideia em peças reais com acabamento limpo, cores sob medida e prévia digital antes de imprimir. Atendemos varejo e atacado para lojas em Itambé e região.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="hero-wa-btn" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/>
+            </svg>
+            Pedir orçamento no WhatsApp
+          </a>
+          <a class="btn btn-glass" href="#catalogo">
+            Ver catálogo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-stat">
+            <strong>Prévia antes</strong>
+            <span>Você aprova antes de imprimir</span>
+          </div>
+          <div class="hero-stat">
+            <strong>R$ 4,50</strong>
+            <span>A partir de 50 un. no atacado</span>
+          </div>
+          <div class="hero-stat">
+            <strong>Itambé/BA</strong>
+            <span>Retirada ou entrega combinada</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Marquee -->
+    <div class="marquee" aria-label="Categorias produzidas pela AGponto3D">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">Chaveiros com nome</span>
+          <span class="marquee-item">Chaveiros articulados</span>
+          <span class="marquee-item">Letreiros e letras caixa</span>
+          <span class="marquee-item">Plaquinhas Pix</span>
+          <span class="marquee-item">Suportes e organizadores</span>
+          <span class="marquee-item">Peças sob encomenda</span>
+          <span class="marquee-item">Atacado para lojas</span>
+          <span class="marquee-item">Brindes personalizados</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-item">Chaveiros com nome</span>
+          <span class="marquee-item">Chaveiros articulados</span>
+          <span class="marquee-item">Letreiros e letras caixa</span>
+          <span class="marquee-item">Plaquinhas Pix</span>
+          <span class="marquee-item">Suportes e organizadores</span>
+          <span class="marquee-item">Peças sob encomenda</span>
+          <span class="marquee-item">Atacado para lojas</span>
+          <span class="marquee-item">Brindes personalizados</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Catálogo -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section-head section-head--row" data-reveal>
+          <div>
+            <p class="eyebrow">Catálogo</p>
+            <h2 class="section-title">O que fazemos em impressão 3D</h2>
+            <p class="section-desc">
+              Escolha a categoria, chame no WhatsApp e personalize cores, nomes e medidas do seu jeito.
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filtrar categorias">
+            <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="chaveiros" aria-pressed="false">Chaveiros</button>
+            <button type="button" class="filter-btn" data-filter="comercio" aria-pressed="false">Comércio</button>
+            <button type="button" class="filter-btn" data-filter="personalizado" aria-pressed="false">Sob encomenda</button>
+          </div>
+        </div>
+
+        <div class="catalog-grid">
+          <!-- Card 1 -->
+          <article class="product-card" data-category="chaveiros" data-reveal style="--delay: 40ms;">
+            <div class="product-media">
+              <!-- TROCAR FOTO: substitua imagens/chaveiro-nome.jpg -->
+              <img src="imagens/chaveiro-nome.jpg" alt="Chaveiros com nome personalizados impressos em 3D em preto, verde e amarelo" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="product-tag">Chaveiros</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Chaveiros com nome</h3>
+              <p class="product-desc">
+                Feitos em camadas coloridas com alto contraste e argola reforçada. Ideais para presente, brindes de loja, lembrancinhas e identificação de mochilas.
+              </p>
+              <div class="product-footer">
+                <div class="product-price">
+                  A partir de
+                  <strong>R$ 4,50 no atacado</strong>
+                </div>
+                <a class="btn btn-primary btn-sm" id="card-wa-chaveiro-nome" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                  Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card" data-category="chaveiros" data-reveal style="--delay: 90ms;">
+            <div class="product-media">
+              <!-- TROCAR FOTO: substitua imagens/chaveiro-articulado.jpg -->
+              <img src="imagens/chaveiro-articulado.jpg" alt="Chaveiros articulados impressos em 3D em formato de dragões e polvo" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="product-tag">Chaveiros</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Chaveiros articulados</h3>
+              <p class="product-desc">
+                Modelos flexíveis e divertidos que se movem na mão, impressos em uma única peça com encaixe perfeito. Sucesso em revenda para lojas e presentes criativos.
+              </p>
+              <div class="product-footer">
+                <div class="product-price">
+                  Varejo ou atacado
+                  <strong>Mistura modelos</strong>
+                </div>
+                <a class="btn btn-primary btn-sm" id="card-wa-chaveiro-articulado" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                  Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card" data-category="comercio" data-reveal style="--delay: 140ms;">
+            <div class="product-media">
+              <!-- TROCAR FOTO: substitua imagens/letreiro-caixa.jpg -->
+              <img src="imagens/letreiro-caixa.jpg" alt="Letreiros e letras caixa em alto relevo impressos em 3D sobre balcão" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="product-tag">Comércio</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Letreiros e letras caixa</h3>
+              <p class="product-desc">
+                Nomes de marca, monogramas e placas de balcão em relevo 3D para destacar sua loja, estúdio ou escritório com as cores da sua identidade visual.
+              </p>
+              <div class="product-footer">
+                <div class="product-price">
+                  Valor conforme
+                  <strong>tamanho e cor</strong>
+                </div>
+                <a class="btn btn-primary btn-sm" id="card-wa-letreiro" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card" data-category="comercio" data-reveal style="--delay: 40ms;">
+            <div class="product-media">
+              <!-- TROCAR FOTO: substitua imagens/plaquinha-pix.jpg -->
+              <img src="imagens/plaquinha-pix.jpg" alt="Plaquinha Pix de balcão impressa em 3D com suporte e acabamento preto, verde e amarelo" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="product-tag">Comércio</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Plaquinhas Pix</h3>
+              <p class="product-desc">
+                Suporte firme para balcão com QR Code, chave Pix e logotipo da sua empresa em relevo. Facilita o pagamento e deixa o caixa mais organizado e profissional.
+              </p>
+              <div class="product-footer">
+                <div class="product-price">
+                  Personalizada
+                  <strong>com seu QR Code</strong>
+                </div>
+                <a class="btn btn-primary btn-sm" id="card-wa-pix" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="product-card" data-category="personalizado" data-reveal style="--delay: 90ms;">
+            <div class="product-media">
+              <!-- TROCAR FOTO: substitua imagens/suporte-organizador.jpg -->
+              <img src="imagens/suporte-organizador.jpg" alt="Organizador modular com divisórias impresso em 3D" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="product-tag">Organização</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Suportes e organizadores</h3>
+              <p class="product-desc">
+                Bandejas modulares, gavetas organizadoras, suportes de celular, fones e controles feitos sob medida para deixar sua mesa ou oficina muito mais prática.
+              </p>
+              <div class="product-footer">
+                <div class="product-price">
+                  Sob medida
+                  <strong>para sua mesa</strong>
+                </div>
+                <a class="btn btn-primary btn-sm" id="card-wa-suportes" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="product-card" data-category="personalizado" data-reveal style="--delay: 140ms;">
+            <div class="product-media">
+              <!-- TROCAR FOTO: substitua imagens/peca-sob-encomenda.jpg -->
+              <img src="imagens/peca-sob-encomenda.jpg" alt="Peças técnicas, engrenagem e suportes sob encomenda impressos em 3D" width="1152" height="864" loading="lazy" decoding="async">
+              <span class="product-tag">Projetos</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Peças sob encomenda</h3>
+              <p class="product-desc">
+                Engrenagens, tampas, adaptadores, suportes técnicos e protótipos feitos a partir de arquivo STL, foto ou medidas da peça quebrada que você precisa repor.
+              </p>
+              <div class="product-footer">
+                <div class="product-price">
+                  Projeto exclusivo
+                  <strong>envie sua ideia</strong>
+                </div>
+                <a class="btn btn-primary btn-sm" id="card-wa-encomenda" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                  Orçar
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="catalog-note">
+          Imagens ilustrativas de exemplo — cada encomenda é produzida nas cores, no tamanho e nos detalhes aprovados por você antes da impressão.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tabela de Atacado para lojas -->
+    <section class="section section-alt" id="atacado">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Atacado para lojas</p>
+          <h2 class="section-title">Compre em quantidade e pague menos por unidade</h2>
+          <p class="section-desc">
+            Valores de referência para chaveiros personalizados e modelos padrão. Ideal para papelarias, lojas de presentes, eventos, brindes e revendedores.
+          </p>
+        </div>
+
+        <div class="wholesale-layout">
+          <div class="glass-panel" data-reveal style="--delay: 40ms;">
+            <div class="pricing-table-wrap">
+              <table class="pricing-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Faixa de quantidade</th>
+                    <th scope="col">Valor por unidade</th>
+                    <th scope="col">Vantagem</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="tier-name">Varejo</span>
+                      <span class="tier-sub">1 a 9 unidades</span>
+                    </td>
+                    <td>
+                      <span class="tier-price">R$ 10,00<small>/un.</small></span>
+                    </td>
+                    <td><span class="tier-saving tier-saving--base">Valor unitário</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="tier-name">Atacado inicial</span>
+                      <span class="tier-sub">10 a 29 unidades</span>
+                    </td>
+                    <td>
+                      <span class="tier-price">R$ 6,00<small>/un.</small></span>
+                    </td>
+                    <td><span class="tier-saving">40% menor</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="tier-name">Atacado lojista</span>
+                      <span class="tier-sub">30 a 49 unidades</span>
+                    </td>
+                    <td>
+                      <span class="tier-price">R$ 5,00<small>/un.</small></span>
+                    </td>
+                    <td><span class="tier-saving">50% menor</span></td>
+                  </tr>
+                  <tr class="is-best">
+                    <td>
+                      <span class="tier-name">Atacado 50+</span>
+                      <span class="tier-sub">50 ou mais unidades</span>
+                    </td>
+                    <td>
+                      <span class="tier-price">R$ 4,50<small>/un.</small></span>
+                    </td>
+                    <td><span class="tier-saving">Melhor preço (55% menor)</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="wholesale-mix-note">
+              <strong>Pode misturar modelos e cores!</strong> A faixa de preço considera a quantidade total do pedido — combine nomes, modelos articulados e cores diferentes para atingir o melhor valor.
+            </div>
+          </div>
+
+          <!-- Simulador rápido -->
+          <aside class="glass-panel" aria-label="Simulador de pedido no atacado" data-reveal style="--delay: 110ms;">
+            <h3 class="calc-title">Simule seu pedido</h3>
+            <p class="calc-desc">Arraste para ver na hora o valor unitário e o total estimado.</p>
+
+            <div class="calc-control">
+              <div class="calc-label-row">
+                <label for="calc-range">Quantidade total</label>
+                <span class="calc-qty-badge" id="calc-qty">30 unidades</span>
+              </div>
+              <input class="calc-range" id="calc-range" type="range" min="1" max="100" value="30">
+              <div class="calc-presets" role="group" aria-label="Quantidades rápidas">
+                <button type="button" class="preset-btn" data-qty="5">5 un.</button>
+                <button type="button" class="preset-btn" data-qty="10">10 un.</button>
+                <button type="button" class="preset-btn is-active" data-qty="30">30 un.</button>
+                <button type="button" class="preset-btn" data-qty="50">50 un.</button>
+                <button type="button" class="preset-btn" data-qty="100">100 un.</button>
+              </div>
+            </div>
+
+            <div class="calc-summary">
+              <div class="calc-row">
+                <span>Faixa aplicada</span>
+                <strong id="calc-tier">Atacado 30 a 49</strong>
+              </div>
+              <div class="calc-row">
+                <span>Preço por unidade</span>
+                <strong id="calc-unit">R$ 5,00</strong>
+              </div>
+              <div class="calc-row calc-row--total">
+                <span>Total estimado</span>
+                <strong id="calc-total">R$ 150,00</strong>
+              </div>
+              <p class="calc-saving-text" id="calc-saving">Economia estimada de R$ 150,00 em relação ao varejo</p>
+            </div>
+
+            <div class="calc-cta">
+              <a class="btn btn-yellow btn-block" id="calc-wa-btn" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                Pedir orçamento no WhatsApp
+              </a>
+            </div>
+            <p class="calc-footnote">Estimativa para itens da tabela padrão. Projetos maiores ou especiais têm orçamento personalizado.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Como funciona</p>
+          <h2 class="section-title">Da sua ideia até a peça pronta em 5 passos</h2>
+          <p class="section-desc">
+            Sem complicação e sem surpresa: você acompanha a prévia e só imprimimos depois da sua aprovação.
+          </p>
+        </div>
+
+        <ol class="steps-grid" style="list-style:none;margin:0;padding:0;">
+          <li class="step-card" data-reveal style="--delay: 30ms;">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Você manda a ideia ou foto</h3>
+            <p class="step-desc">Envie no WhatsApp o texto, imagem de referência, medidas ou arquivo STL e diga as cores desejadas.</p>
+          </li>
+          <li class="step-card" data-reveal style="--delay: 80ms;">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Eu mostro a prévia</h3>
+            <p class="step-desc">Preparo o modelo digital para você visualizar o formato, as proporções e a combinação de cores.</p>
+          </li>
+          <li class="step-card" data-reveal style="--delay: 130ms;">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Você aprova</h3>
+            <p class="step-desc">Se precisar mudar algum detalhe, ajustamos antes de ligar a impressora. Só vai para produção com seu OK.</p>
+          </li>
+          <li class="step-card" data-reveal style="--delay: 180ms;">
+            <div class="step-number">04</div>
+            <h3 class="step-title">Eu imprimo</h3>
+            <p class="step-desc">Produção em impressora 3D com conferência de encaixes, acabamento limpo e checagem antes de embalar.</p>
+          </li>
+          <li class="step-card" data-reveal style="--delay: 230ms;">
+            <div class="step-number">05</div>
+            <h3 class="step-title">Retirada ou entrega</h3>
+            <p class="step-desc">Você retira em Itambé/BA ou combinamos a entrega pelo WhatsApp no melhor horário para você.</p>
+          </li>
+        </ol>
+
+        <div class="how-cta-bar" data-reveal>
+          <div>
+            <h3>Tem uma ideia ou referência aí no celular?</h3>
+            <p>Manda uma foto pelo WhatsApp e receba seu orçamento sem compromisso.</p>
+          </div>
+          <a class="btn btn-primary" id="how-wa-btn" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+            Pedir orçamento no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perguntas Frequentes -->
+    <section class="section section-alt" id="duvidas">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 class="section-title">Tire suas dúvidas antes de pedir</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" open>
+            <summary>
+              Posso misturar modelos e cores no pedido de atacado?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Sim! A faixa de atacado vale pela quantidade total do pedido. Você pode misturar nomes diferentes, modelos articulados e cores variadas para chegar em 10, 30 ou 50+ unidades e pagar menos por peça.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Preciso ter o arquivo 3D (STL) pronto para encomendar?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Não precisa. Pode enviar apenas o nome, uma foto de referência, um esboço ou a medida da peça. Se você já tiver o arquivo STL, pode mandar também para agilizar o orçamento.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Qual é o prazo de produção?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              O prazo varia conforme o tamanho e a quantidade de peças na fila. Peças simples e pequenos pedidos costumam sair rápido; pedidos maiores no atacado têm prazo combinado diretamente no WhatsApp antes do pagamento.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Como funciona a retirada e a entrega?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Estamos em Itambé/BA. Você pode combinar a retirada local diretamente pelo WhatsApp ou alinhar entrega na cidade e envio para cidades próximas conforme disponibilidade.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Quais materiais e cores estão disponíveis?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Trabalhamos principalmente com filamento PLA e PETG, escolhendo o material ideal para cada uso (decorativo, comercial ou peça técnica). Consulte pelo WhatsApp as cores disponíveis em estoque no momento do pedido.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              Como faço para cuidar das minhas peças em 3D?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Para limpeza, use apenas pano macio levemente umedecido com água e sabão neutro. Evite deixar peças de PLA expostas por muito tempo ao sol forte ou dentro de carro fechado em dias muito quentes.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand" aria-label="AGponto3D">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M32 10L50 20.5V41.5L32 52L14 41.5V20.5L32 10Z" stroke="#22c55e" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M32 10V31M32 31L50 20.5M32 31L14 20.5" stroke="#22c55e" stroke-width="3" stroke-linejoin="round" opacity="0.72"/>
+                <path d="M32 31V52" stroke="#f4c430" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="32" cy="31" r="6" fill="#f4c430"/>
+              </svg>
+            </span>
+            <span class="brand-text">AG<span class="dot">ponto</span><span class="d3">3D</span></span>
+          </a>
+          <p>
+            Impressão 3D personalizada em Itambé, Bahia. Chaveiros, letreiros, plaquinhas Pix, organizadores e peças sob encomenda no varejo e atacado.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-list">
+            <li><a href="#catalogo">Catálogo de produtos</a></li>
+            <li><a href="#atacado">Tabela de atacado</a></li>
+            <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#duvidas">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul class="footer-list">
+            <li>
+              <a href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/>
+                </svg>
+                WhatsApp: 77 99155-3091
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/agponto3d" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                </svg>
+                Instagram: @agponto3d
+              </a>
+            </li>
+            <li>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                Itambé/BA
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> AGponto3D · Itambé/BA. Todos os direitos reservados.</p>
+        <div class="footer-legal">
+          <a href="privacidade.html">Política de Privacidade (LGPD)</a>
+          <a href="termos.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="wa-float" id="float-wa-btn" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa aria-label="Falar com a AGponto3D no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 6.99c0 5.45-4.44 9.89-9.89 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/>
+    </svg>
+    <span>Orçamento</span>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
