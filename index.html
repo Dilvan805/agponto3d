@@ -38,7 +38,6 @@
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="#monte-seu-chaveiro">Monte seu chaveiro</a>
         <a href="#catalogo">Catálogo</a>
-        <a href="#atacado">Atacado</a>
         <a href="#como-funciona">Como funciona</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
@@ -64,7 +63,6 @@
   <!-- Menu mobile -->
   <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile" aria-hidden="true">
     <a class="mobile-link" href="#catalogo">Catálogo</a>
-    <a class="mobile-link" href="#atacado">Tabela de Atacado</a>
     <a class="mobile-link" href="#como-funciona">Como funciona</a>
     <a class="mobile-link" href="#duvidas">Perguntas frequentes</a>
     <a class="btn btn-primary btn-block" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
@@ -329,126 +327,6 @@
       </div>
     </section>
 
-    <!-- Tabela de Atacado para lojas -->
-    <section class="section section-alt" id="atacado">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">Atacado para lojas</p>
-          <h2 class="section-title">Compre em quantidade e pague menos por unidade</h2>
-          <p class="section-desc">
-            Valores de referência para chaveiros personalizados e modelos padrão. Ideal para papelarias, lojas de presentes, eventos, brindes e revendedores.
-          </p>
-        </div>
-
-        <div class="wholesale-layout">
-          <div class="glass-panel" data-reveal style="--delay: 40ms;">
-            <div class="pricing-table-wrap">
-              <table class="pricing-table">
-                <thead>
-                  <tr>
-                    <th scope="col">Faixa de quantidade</th>
-                    <th scope="col">Valor por unidade</th>
-                    <th scope="col">Vantagem</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>
-                      <span class="tier-name">Varejo</span>
-                      <span class="tier-sub">1 a 9 unidades</span>
-                    </td>
-                    <td>
-                      <span class="tier-price">R$ 10,00<small>/un.</small></span>
-                    </td>
-                    <td><span class="tier-saving tier-saving--base">Valor unitário</span></td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <span class="tier-name">Atacado inicial</span>
-                      <span class="tier-sub">10 a 29 unidades</span>
-                    </td>
-                    <td>
-                      <span class="tier-price">R$ 6,00<small>/un.</small></span>
-                    </td>
-                    <td><span class="tier-saving">40% menor</span></td>
-                  </tr>
-                  <tr>
-                    <td>
-                      <span class="tier-name">Atacado lojista</span>
-                      <span class="tier-sub">30 a 49 unidades</span>
-                    </td>
-                    <td>
-                      <span class="tier-price">R$ 5,00<small>/un.</small></span>
-                    </td>
-                    <td><span class="tier-saving">50% menor</span></td>
-                  </tr>
-                  <tr class="is-best">
-                    <td>
-                      <span class="tier-name">Atacado maior</span>
-                      <span class="tier-sub">50 ou mais unidades</span>
-                    </td>
-                    <td>
-                      <span class="tier-price">R$ 4,50<small>/un.</small></span>
-                    </td>
-                    <td><span class="tier-saving">Melhor preço (55% menor)</span></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="wholesale-mix-note">
-              <strong>Pode misturar modelos e cores!</strong> A faixa de preço considera a quantidade total do pedido — combine nomes, modelos articulados e cores diferentes para atingir o melhor valor.
-            </div>
-          </div>
-
-          <!-- Simulador rápido -->
-          <aside class="glass-panel" aria-label="Simulador de pedido no atacado" data-reveal style="--delay: 110ms;">
-            <h3 class="calc-title">Simule seu pedido</h3>
-            <p class="calc-desc">Arraste para ver na hora o valor unitário e o total estimado.</p>
-
-            <div class="calc-control">
-              <div class="calc-label-row">
-                <label for="calc-range">Quantidade total</label>
-                <span class="calc-qty-badge" id="calc-qty">30 unidades</span>
-              </div>
-              <input class="calc-range" id="calc-range" type="range" min="1" max="100" value="30">
-              <div class="calc-presets" role="group" aria-label="Quantidades rápidas">
-                <button type="button" class="preset-btn" data-qty="5">5 un.</button>
-                <button type="button" class="preset-btn" data-qty="10">10 un.</button>
-                <button type="button" class="preset-btn is-active" data-qty="30">30 un.</button>
-                <button type="button" class="preset-btn" data-qty="50">50 un.</button>
-                <button type="button" class="preset-btn" data-qty="100">100 un.</button>
-              </div>
-            </div>
-
-            <div class="calc-summary">
-              <div class="calc-row">
-                <span>Faixa aplicada</span>
-                <strong id="calc-tier">Atacado 30 a 49</strong>
-              </div>
-              <div class="calc-row">
-                <span>Preço por unidade</span>
-                <strong id="calc-unit">R$ 5,00</strong>
-              </div>
-              <div class="calc-row calc-row--total">
-                <span>Total estimado</span>
-                <strong id="calc-total">R$ 150,00</strong>
-              </div>
-              <p class="calc-saving-text" id="calc-saving">Economia estimada de R$ 150,00 em relação ao varejo</p>
-            </div>
-
-            <div class="calc-cta">
-              <a class="btn btn-yellow btn-block" id="calc-wa-btn" href="https://wa.me/5577991553091?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impress%C3%A3o%203D" data-wa>
-                Pedir orçamento no WhatsApp
-              </a>
-            </div>
-            <p class="calc-footnote">Estimativa para itens da tabela padrão. Projetos maiores ou especiais têm orçamento personalizado.</p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- Como funciona -->
     <section class="section" id="como-funciona">
       <div class="container">
         <div class="section-head" data-reveal>
