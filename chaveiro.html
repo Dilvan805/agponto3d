@@ -189,7 +189,7 @@ table{border-collapse:collapse;width:100%;font-size:18px}th,td{text-align:left;p
       <dl id="ficha" aria-label="Medidas finais">
         <div><dt>Tamanho</dt><dd id="f-tam">–</dd></div>
         <div><dt>Peso</dt><dd id="f-peso">–</dd></div>
-        <div><dt>Custo</dt><dd id="f-custo">–</dd></div>
+        <div style="display:none"><dt>Custo</dt><dd id="f-custo">–</dd></div>
       </dl>
     </div>
   </section>
@@ -4678,7 +4678,7 @@ varying vec3 vMm;`).replace("#include <normal_fragment_maps>",`#include <normal_
  */
 </script>
 <style>
-.extras,.baixar,#b-json,#sem-download{display:none!important}
+.extras,.baixar,#b-json,#sem-download,#f-custo{display:none!important}
 #ag-cta{position:sticky;bottom:0;background:#0b3d24;color:#fff;padding:14px;text-align:center;font-family:system-ui,sans-serif;z-index:50}
 #ag-cta p{margin:0 0 10px;font-size:16px}
 #ag-cta a{display:inline-block;background:#25d366;color:#06351c;font-weight:800;font-size:18px;padding:14px 22px;border-radius:999px;text-decoration:none}
